@@ -132,11 +132,12 @@ https://lists.sourceforge.net/lists/listinfo/salix-main
 = SEE ALSO =
 
 **clocksetup**(8),
-**flatpak**(8),
+**flatpak**(1),
 **keyboardsetup**(8),
 **localesetup**(8),
 **modprobe**(8),
-**modprobe.conf**(5),
+**modprobe.d**(5),
+**netsetup**(8),
 **nm-applet**(1),
 **nmcli**(1),
 **nmtui**(1),
@@ -146,7 +147,8 @@ https://lists.sourceforge.net/lists/listinfo/salix-main
 **servicesetup**(8),
 **slapt-get**(8),
 **slapt-src**(8),
-**spkg**(8)
+**spkg**(8),
+**usersetup**(8)
 
 
 = AUTHORS =
