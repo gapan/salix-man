@@ -72,9 +72,8 @@ List all loaded modules.
 Load module.
 :  **rmmod -v module**
 Unload module.
-:  **echo "module_name" >> /etc/modprobe.d/file.conf**
-Force the automatic loading of a module.
-You can give the name you want to file.conf (ie. atboot.conf)
+:  **echo "/sbin/modprobe module_name" >> /etc/rc.d/rc.modules.local**
+Load a module automatically at boot. The file must be executable.
 :  **echo "blacklist module" >> /etc/modprobe.d/blacklist.conf**
 Prevent loading of a module.
 
