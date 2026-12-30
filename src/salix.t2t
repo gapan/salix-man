@@ -82,6 +82,25 @@ Users and Groups management.
 Most of the tools mentioned here have graphical (GTK) counterparts.
 
 
+= EXAMPLES =
+
+Apart from searching for packages and listing services, these commands
+require superuser privileges.
+
+:  **slapt-get --search name**
+Search for a package.
+:  **slapt-get --install name**
+Install a package, along with its dependencies.
+:  **slapt-get --remove name**
+Remove a package.
+:  **service list**
+List all available services and their status.
+:  **service start name**
+Start a service and enable it at boot.
+:  **service stop name**
+Stop a service and disable it at boot.
+
+
 = MODULES =
 
 Modules are pieces of code that can be loaded and unloaded into the
