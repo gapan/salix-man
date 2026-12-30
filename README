@@ -4,6 +4,10 @@ This man page is written with txt2tags.
 
 For running txt2tags you need python and gettext installed.
 
+To build and install (as root):
+$ make
+# make install
+
 Once installed:
 $ man salix
 
