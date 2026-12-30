@@ -78,6 +78,10 @@ from upgrades by default. You may add more packages to the EXCLUDE list
 if you want.
 
 
+Upgrades may leave new versions of configuration files on your system,
+with a .new suffix. Run **dotnew** with superuser privileges after
+upgrading, to review them and choose which ones to keep.
+
 In a graphical environment, **salix-update-notifier** displays a
 notification when there are package updates available.
 
