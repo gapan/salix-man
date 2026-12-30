@@ -10,7 +10,12 @@ SALIX
 %!postproc(html): <HEAD> '<HEAD>\n<STYLE>body{margin:3em;} pre{background:#ffc;}</STYLE>'
 
 
-= SALIX =
+= NAME =
+
+salix - essential guide to administering Salix OS
+
+
+= DESCRIPTION =
 
 This manual page allows you to read the essential minimum to administer
 your Salix Operating System. Please refer to each command's individual
