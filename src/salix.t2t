@@ -49,9 +49,10 @@ privileges:
 :  **slapt-get --update**
 Retrieve the latest package lists from the repositories.
 :  **slapt-get --upgrade**
-Upgrade all installed packages to their latest versions. Kernel packages
-are among those excluded by default. See the EXCLUDE setting in
-/etc/slapt-get/slapt-getrc.
+Upgrade all installed packages to their latest versions. See the EXCLUDE
+setting in /etc/slapt-get/slapt-getrc for packages that are excluded
+from upgrades by default. You may add more packages to the EXCLUDE list
+if you want.
 
 
 In a graphical environment, **salix-update-notifier** displays a
@@ -79,7 +80,8 @@ List, stop or start system services using a dialog-based interface.
 Users and Groups management.
 
 
-Most of the tools mentioned here have graphical (GTK) counterparts.
+Most of the tools mentioned here have graphical (GTK) counterparts. You
+can find them in your Desktop Environment's System menu.
 
 
 = EXAMPLES =
