@@ -164,7 +164,7 @@ Regenerate the configuration of the GRUB boot loader.
 
 = WIRED/WIRELESS NETWORK CONNECTION MANAGER =
 
-Wired and wireless network connection can be managed with a single tool,
+Wired and wireless network connections can be managed with a single tool,
 **Network Manager**.  Note that the networkmanager
 service must be activated in the startup services in order to use it. If you
 are using a Desktop Environment, you should normally find a
@@ -176,7 +176,7 @@ This command starts the Network Manager client with a system tray icon.
 :  **nmtui**
 This command starts the terminal curses client. X11 is not needed.
 :  **nmcli**
-This is command-line tool for controlling NetworkManager.
+This is a command-line tool for controlling Network Manager.
 
 
 If you don't have **Network Manager** installed, you can configure your
