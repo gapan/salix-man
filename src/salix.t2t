@@ -99,21 +99,22 @@ This command starts the terminal curses client. X11 is not needed.
 This is command-line tool for controlling NetworkManager.
 
 
-If you don't have wicd installed, you can configure your wired network
-using **netsetup** (run it from a terminal with superuser priviliges).
+If you don't have **Network Manager** installed, you can configure your
+wired network using **netsetup** (run it from a terminal with superuser
+privileges).
 **netsetup** doesn't support wireless connections.
 
 
 = SALIX DEVELOPMENT =
 
 :  **Translate**
-You can help with translating various componenents of the distribution
-using. Visit the following page for more details:
+You can help with translating various components of the distribution.
+Visit the following page for more details:
 https://salixos.org/translate.html
 :  **Package Submissions**
 You can submit packages for inclusion in the Salix repositories using
 our package submission tracker (but please read the wiki about package
-building rules are submission guidelines first). You can find a link in
+building rules and submission guidelines first). You can find a link in
 the salix main project page.
 :  **Bugs/Wishes/...**
 You can either use our bugtracker (you can find a link in the salix main
@@ -140,7 +141,7 @@ https://lists.sourceforge.net/lists/listinfo/salix-main
 **modprobe**(8),
 **modprobe.conf**(5),
 **nm-applet**(1),
-**nmcli**(1)
+**nmcli**(1),
 **nmtui**(1),
 **pkgtool**(8),
 **reposetup**(8),
@@ -148,7 +149,7 @@ https://lists.sourceforge.net/lists/listinfo/salix-main
 **servicesetup**(8),
 **slapt-get**(8),
 **slapt-src**(8),
-**spkg**(8),
+**spkg**(8)
 
 
 = AUTHORS =
