@@ -22,6 +22,29 @@ your Salix Operating System. Please refer to each command's individual
 manual page for more details.
 
 
+= SUPERUSER PRIVILEGES =
+
+Every member of the wheel group can use **sudo** to gain superuser
+privileges. The first user that is created during installation is a
+member of that group. The root account is disabled by default, but you
+can enable it at any time.
+
+:  **sudo command**
+Run a single command with superuser privileges. You will be asked for
+your own password.
+:  **sudo -i**
+Start a shell with superuser privileges. Use this for commands that
+write to system files using >> because **sudo command** is not enough
+for them.
+:  **sudo usermod -a -G wheel username**
+Add another user to the wheel group. The change takes effect the next
+time that user logs in.
+:  **sudo passwd root**
+Enable the root account, by setting a password for it.
+:  **sudo passwd -l root**
+Disable logging in to the root account with a password again.
+
+
 = PACKAGE MANAGEMENT =
 
 :  **slapt-get**
@@ -199,6 +222,7 @@ https://lists.sourceforge.net/lists/listinfo/salix-main
 **nm-applet**(1),
 **nmcli**(1),
 **nmtui**(1),
+**passwd**(1),
 **pkgtool**(8),
 **reposetup**(8),
 **service**(8),
@@ -206,6 +230,7 @@ https://lists.sourceforge.net/lists/listinfo/salix-main
 **slapt-get**(8),
 **slapt-src**(8),
 **spkg**(8),
+**sudo**(8),
 **usersetup**(8)
 
 
