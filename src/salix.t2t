@@ -178,7 +178,7 @@ project page) or the Salix forums.
 Join the //#salix// channel on //irc.libera.chat// network.
 :  **Support Forum**
 https://forum.salixos.org
-:  **Mailing-List : salix-main AT lists.sourceforge.net**
+:  **Mailing-List : salix-main@lists.sourceforge.net**
 Registration and archives:
 https://lists.sourceforge.net/lists/listinfo/salix-main
 
@@ -210,8 +210,8 @@ https://lists.sourceforge.net/lists/listinfo/salix-main
 = AUTHORS =
 
 The salix manpage was originally written by Frederic Galusik
-<fredg~at~salixos~dot~org> and subsequently edited by George Vlahavas
-<vlahavas~at~gmail~dot~com>.
+<fredg@salixos.org> and subsequently edited by George Vlahavas
+<vlahavas@gmail.com>.
 
 
 = COPYRIGHT =
