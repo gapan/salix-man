@@ -82,9 +82,7 @@ manually with **modprobe**.
 = WIRED/WIRELESS NETWORK CONNECTION MANAGER =
 
 Wired and wireless network connection can be managed with a single tool,
-**Network Manager**.  **Network Manager** uses built-in linux
-wireless-tools, such as **ifconfig** and **iwconfig** to get and
-configure network info.  Note that networkmanager and wireless
+**Network Manager**.  Note that networkmanager and wireless
 must be activated in the startup services in order to make
 wireless networks visible on Network Manager's interface. If you
 are using a Desktop Environment, you should normally find a
