@@ -82,9 +82,8 @@ manually with **modprobe**.
 = WIRED/WIRELESS NETWORK CONNECTION MANAGER =
 
 Wired and wireless network connection can be managed with a single tool,
-**Network Manager**.  Note that networkmanager and wireless
-must be activated in the startup services in order to make
-wireless networks visible on Network Manager's interface. If you
+**Network Manager**.  Note that the networkmanager
+service must be activated in the startup services in order to use it. If you
 are using a Desktop Environment, you should normally find a
 **Network Manager** icon running in your system tray. Otherwise you can run
 one of its clients:
