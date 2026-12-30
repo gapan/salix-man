@@ -120,6 +120,19 @@ Prevent a module from being loaded automatically. It can still be loaded
 manually with **modprobe**.
 
 
+= KERNEL AND BOOT LOADER =
+
+After installing a different kernel, run the following commands with
+superuser privileges, in this order:
+
+:  **geninitrd**
+Regenerate the initial ramdisk (/boot/initrd.gz) for the installed
+generic kernel. It is suitable for most systems, but if your root
+partition is encrypted you need to create it with **mkinitrd** instead.
+:  **update-grub**
+Regenerate the configuration of the GRUB boot loader.
+
+
 = WIRED/WIRELESS NETWORK CONNECTION MANAGER =
 
 Wired and wireless network connection can be managed with a single tool,
@@ -174,8 +187,10 @@ https://lists.sourceforge.net/lists/listinfo/salix-main
 
 **clocksetup**(8),
 **flatpak**(1),
+**grub-mkconfig**(8),
 **keyboardsetup**(8),
 **localesetup**(8),
+**mkinitrd**(8),
 **modprobe**(8),
 **modprobe.d**(5),
 **netsetup**(8),
